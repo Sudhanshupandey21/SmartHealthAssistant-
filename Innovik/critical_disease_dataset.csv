@@ -1,0 +1,76 @@
+Disease,Symptom1,Symptom2,Symptom3,Symptom4,Symptom5,Symptom6,Symptom7,Symptom8,Symptom9,Symptom10,Probability (%),Previous Cases,Suggestion
+Heart Attack,rapid heartbeat,fatigue,shortness of breath,vomiting,sweating,chest pain,dizziness,pain in arm,jaw pain,nausea,84.02,5611305,Seek emergency care if persists
+Heart Attack,dizziness,nausea,chest pain,jaw pain,vomiting,sweating,shortness of breath,pain in arm,fatigue,rapid heartbeat,93.4,2477812,"Rest, hydration, paracetamol"
+Heart Attack,shortness of breath,nausea,pain in arm,chest pain,rapid heartbeat,vomiting,dizziness,fatigue,sweating,jaw pain,73.77,4200360,Consult doctor immediately
+Heart Attack,dizziness,fatigue,vomiting,chest pain,sweating,shortness of breath,rapid heartbeat,jaw pain,pain in arm,nausea,84.77,5341755,"Rest, hydration, paracetamol"
+Heart Attack,fatigue,nausea,chest pain,rapid heartbeat,sweating,dizziness,vomiting,jaw pain,shortness of breath,pain in arm,89.48,1245925,"Rest, hydration, paracetamol"
+Stroke,blurred vision,weakness,trouble speaking,headache,confusion,numbness,paralysis,loss of balance,dizziness,trouble walking,92.49,4477883,"Rest, hydration, paracetamol"
+Stroke,blurred vision,dizziness,headache,trouble walking,loss of balance,confusion,trouble speaking,numbness,weakness,paralysis,92.42,9021751,Healthy diet and exercise recommended
+Stroke,trouble speaking,loss of balance,weakness,numbness,headache,dizziness,confusion,blurred vision,trouble walking,paralysis,75.8,6257563,"Rest, hydration, paracetamol"
+Stroke,loss of balance,dizziness,confusion,trouble speaking,headache,trouble walking,weakness,paralysis,numbness,blurred vision,72.19,8370470,Medication and rest required
+Stroke,weakness,paralysis,loss of balance,trouble speaking,trouble walking,blurred vision,headache,numbness,dizziness,confusion,92.28,3319323,Healthy diet and exercise recommended
+Kidney Failure,vomiting,loss of appetite,muscle cramps,itchy skin,confusion,urine changes,fatigue,shortness of breath,swelling,nausea,92.88,2821749,"Rest, hydration, paracetamol"
+Kidney Failure,fatigue,shortness of breath,loss of appetite,swelling,confusion,urine changes,vomiting,muscle cramps,itchy skin,nausea,94.66,6957043,"Rest, hydration, paracetamol"
+Kidney Failure,shortness of breath,swelling,urine changes,confusion,nausea,vomiting,loss of appetite,muscle cramps,itchy skin,fatigue,80.98,9328767,Consult doctor immediately
+Kidney Failure,urine changes,itchy skin,confusion,swelling,nausea,loss of appetite,fatigue,vomiting,shortness of breath,muscle cramps,80.7,3491151,Healthy diet and exercise recommended
+Kidney Failure,swelling,fatigue,vomiting,itchy skin,urine changes,loss of appetite,nausea,confusion,shortness of breath,muscle cramps,84.77,7590274,Seek emergency care if persists
+Liver Cirrhosis,swelling,nausea,vomiting,fatigue,weakness,jaundice,itchy skin,confusion,abdominal pain,weight loss,88.39,8757195,Seek emergency care if persists
+Liver Cirrhosis,abdominal pain,itchy skin,vomiting,swelling,confusion,weight loss,nausea,fatigue,jaundice,weakness,91.72,9520389,Seek emergency care if persists
+Liver Cirrhosis,confusion,vomiting,jaundice,itchy skin,nausea,fatigue,swelling,weight loss,abdominal pain,weakness,87.65,1644522,Healthy diet and exercise recommended
+Liver Cirrhosis,abdominal pain,vomiting,jaundice,itchy skin,weight loss,swelling,nausea,weakness,fatigue,confusion,80.18,1298264,Consult doctor immediately
+Liver Cirrhosis,abdominal pain,jaundice,fatigue,weakness,weight loss,vomiting,itchy skin,nausea,swelling,confusion,82.08,5881035,Medication and rest required
+Cancer,fever,loss of appetite,vomiting,nausea,fatigue,weakness,swelling,night sweats,pain,weight loss,87.31,8771471,Consult doctor immediately
+Cancer,fatigue,night sweats,fever,nausea,weight loss,pain,vomiting,weakness,swelling,loss of appetite,70.82,6490725,Healthy diet and exercise recommended
+Cancer,fatigue,loss of appetite,pain,night sweats,nausea,swelling,vomiting,fever,weakness,weight loss,94.18,3196218,Medication and rest required
+Cancer,vomiting,pain,fever,weakness,swelling,fatigue,loss of appetite,weight loss,night sweats,nausea,81.97,3675653,Medication and rest required
+Cancer,fever,swelling,loss of appetite,nausea,fatigue,weight loss,pain,weakness,vomiting,night sweats,91.73,2928258,Medication and rest required
+Pneumonia,chills,fever,loss of appetite,chest pain,cough,confusion,fatigue,shortness of breath,sweating,nausea,89.63,1025680,Healthy diet and exercise recommended
+Pneumonia,shortness of breath,cough,chest pain,loss of appetite,fatigue,chills,fever,confusion,nausea,sweating,78.01,4783160,"Rest, hydration, paracetamol"
+Pneumonia,fatigue,loss of appetite,nausea,shortness of breath,sweating,cough,chills,confusion,fever,chest pain,78.1,1101420,Healthy diet and exercise recommended
+Pneumonia,nausea,fever,confusion,chills,cough,fatigue,loss of appetite,chest pain,sweating,shortness of breath,72.68,3714534,Seek emergency care if persists
+Pneumonia,sweating,shortness of breath,fever,nausea,chills,confusion,chest pain,loss of appetite,fatigue,cough,82.54,958314,Healthy diet and exercise recommended
+COVID-19,cough,loss of smell,loss of taste,headache,fatigue,chills,shortness of breath,body ache,fever,sore throat,86.55,4246609,Medication and rest required
+COVID-19,sore throat,fatigue,shortness of breath,fever,loss of taste,cough,loss of smell,headache,body ache,chills,77.08,9486281,"Rest, hydration, paracetamol"
+COVID-19,loss of taste,sore throat,body ache,fatigue,cough,fever,headache,shortness of breath,loss of smell,chills,74.91,1455521,Seek emergency care if persists
+COVID-19,fever,fatigue,sore throat,headache,body ache,shortness of breath,loss of taste,loss of smell,chills,cough,76.66,6910598,Seek emergency care if persists
+COVID-19,cough,shortness of breath,chills,fever,loss of smell,fatigue,headache,loss of taste,body ache,sore throat,86.34,7629088,Seek emergency care if persists
+Tuberculosis,chills,fatigue,weakness,fever,night sweats,weight loss,loss of appetite,chest pain,cough,shortness of breath,94.15,4195812,Consult doctor immediately
+Tuberculosis,weakness,fatigue,chills,cough,loss of appetite,weight loss,chest pain,fever,shortness of breath,night sweats,70.88,814698,Healthy diet and exercise recommended
+Tuberculosis,fever,weakness,chills,loss of appetite,cough,shortness of breath,fatigue,weight loss,chest pain,night sweats,71.98,3084234,Medication and rest required
+Tuberculosis,night sweats,fatigue,shortness of breath,fever,weight loss,weakness,chest pain,chills,loss of appetite,cough,85.3,7067283,Medication and rest required
+Tuberculosis,cough,loss of appetite,weight loss,chills,fever,chest pain,night sweats,shortness of breath,fatigue,weakness,80.46,5305709,Medication and rest required
+Brain Tumor,fatigue,headache,memory loss,confusion,blurred vision,nausea,vomiting,trouble walking,weakness,seizures,96.54,3660361,Medication and rest required
+Brain Tumor,weakness,fatigue,memory loss,blurred vision,nausea,headache,trouble walking,seizures,vomiting,confusion,79.92,5097929,Consult doctor immediately
+Brain Tumor,trouble walking,fatigue,confusion,weakness,seizures,vomiting,nausea,memory loss,headache,blurred vision,88.58,968026,Consult doctor immediately
+Brain Tumor,memory loss,vomiting,nausea,weakness,blurred vision,fatigue,headache,trouble walking,seizures,confusion,84.7,7245435,"Rest, hydration, paracetamol"
+Brain Tumor,memory loss,seizures,vomiting,blurred vision,trouble walking,confusion,fatigue,headache,nausea,weakness,70.92,902724,Consult doctor immediately
+Parkinson's Disease,sleep disorder,slow movement,stiffness,weakness,fatigue,tremor,anxiety,speech problems,balance issues,confusion,98.37,4365928,Seek emergency care if persists
+Parkinson's Disease,stiffness,fatigue,balance issues,speech problems,sleep disorder,tremor,confusion,weakness,slow movement,anxiety,71.46,8425628,Medication and rest required
+Parkinson's Disease,confusion,balance issues,sleep disorder,weakness,speech problems,tremor,anxiety,fatigue,stiffness,slow movement,83.04,672131,Seek emergency care if persists
+Parkinson's Disease,tremor,speech problems,slow movement,weakness,anxiety,confusion,balance issues,fatigue,stiffness,sleep disorder,76.69,2946072,Medication and rest required
+Parkinson's Disease,anxiety,stiffness,balance issues,slow movement,weakness,tremor,fatigue,speech problems,confusion,sleep disorder,94.57,4622163,Healthy diet and exercise recommended
+Epilepsy,confusion,dizziness,muscle stiffness,headache,loss of consciousness,seizures,nausea,fatigue,memory loss,weakness,72.75,3688195,Consult doctor immediately
+Epilepsy,fatigue,headache,seizures,confusion,loss of consciousness,muscle stiffness,weakness,nausea,dizziness,memory loss,95.25,3495975,Consult doctor immediately
+Epilepsy,dizziness,weakness,muscle stiffness,headache,fatigue,loss of consciousness,nausea,confusion,memory loss,seizures,71.72,938758,Medication and rest required
+Epilepsy,confusion,dizziness,loss of consciousness,fatigue,muscle stiffness,nausea,weakness,headache,seizures,memory loss,82.71,7221664,Healthy diet and exercise recommended
+Epilepsy,weakness,confusion,dizziness,loss of consciousness,fatigue,memory loss,nausea,muscle stiffness,headache,seizures,72.3,7822442,Consult doctor immediately
+Sepsis,fever,rapid heartbeat,chills,shortness of breath,nausea,vomiting,weakness,low blood pressure,confusion,fatigue,98.75,1446986,Medication and rest required
+Sepsis,fever,chills,confusion,fatigue,nausea,weakness,rapid heartbeat,vomiting,low blood pressure,shortness of breath,71.2,9221403,Healthy diet and exercise recommended
+Sepsis,vomiting,shortness of breath,confusion,chills,fever,fatigue,nausea,weakness,low blood pressure,rapid heartbeat,78.59,5944515,Consult doctor immediately
+Sepsis,shortness of breath,nausea,low blood pressure,weakness,confusion,chills,vomiting,rapid heartbeat,fatigue,fever,97.6,2449891,Seek emergency care if persists
+Sepsis,fatigue,nausea,confusion,low blood pressure,weakness,rapid heartbeat,chills,fever,shortness of breath,vomiting,75.8,4302308,Consult doctor immediately
+Blood Clot,dizziness,redness,rapid heartbeat,cough,shortness of breath,pain,fatigue,chest pain,warmth,swelling,84.72,9803101,Healthy diet and exercise recommended
+Blood Clot,fatigue,dizziness,shortness of breath,warmth,pain,rapid heartbeat,chest pain,cough,swelling,redness,93.06,1142579,Medication and rest required
+Blood Clot,cough,warmth,swelling,chest pain,fatigue,rapid heartbeat,redness,dizziness,pain,shortness of breath,70.48,1304125,Seek emergency care if persists
+Blood Clot,cough,warmth,rapid heartbeat,redness,swelling,fatigue,pain,shortness of breath,chest pain,dizziness,80.91,3993973,Seek emergency care if persists
+Blood Clot,cough,redness,rapid heartbeat,warmth,chest pain,swelling,fatigue,dizziness,shortness of breath,pain,90.82,7131466,Healthy diet and exercise recommended
+Lung Cancer,bloody cough,wheezing,shortness of breath,fatigue,shoulder pain,weight loss,hoarseness,cough,loss of appetite,chest pain,93.22,1106635,Seek emergency care if persists
+Lung Cancer,cough,shoulder pain,weight loss,chest pain,loss of appetite,bloody cough,fatigue,shortness of breath,wheezing,hoarseness,86.98,6174777,"Rest, hydration, paracetamol"
+Lung Cancer,hoarseness,shoulder pain,chest pain,bloody cough,shortness of breath,cough,wheezing,fatigue,loss of appetite,weight loss,78.57,7678682,Consult doctor immediately
+Lung Cancer,shortness of breath,loss of appetite,fatigue,wheezing,chest pain,hoarseness,weight loss,shoulder pain,cough,bloody cough,89.44,7191831,"Rest, hydration, paracetamol"
+Lung Cancer,fatigue,loss of appetite,shoulder pain,cough,hoarseness,wheezing,shortness of breath,chest pain,bloody cough,weight loss,73.75,9772249,Seek emergency care if persists
+Kidney Stone,nausea,blood in urine,abdominal pain,severe pain,painful urination,back pain,chills,vomiting,fever,weakness,93.18,846378,Medication and rest required
+Kidney Stone,blood in urine,vomiting,painful urination,fever,nausea,abdominal pain,chills,weakness,back pain,severe pain,72.6,2371291,Consult doctor immediately
+Kidney Stone,painful urination,back pain,abdominal pain,fever,blood in urine,severe pain,weakness,chills,nausea,vomiting,91.39,1017479,Medication and rest required
+Kidney Stone,fever,painful urination,chills,weakness,vomiting,nausea,abdominal pain,blood in urine,severe pain,back pain,76.12,6882233,"Rest, hydration, paracetamol"
+Kidney Stone,severe pain,fever,blood in urine,weakness,abdominal pain,chills,nausea,back pain,vomiting,painful urination,94.84,9042775,Consult doctor immediately

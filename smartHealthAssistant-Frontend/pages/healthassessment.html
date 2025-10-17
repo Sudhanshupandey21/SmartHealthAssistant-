@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Health Predictor</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+  <script>
+  // 🧠 Authentication Check
+  document.addEventListener("DOMContentLoaded", () => {
+    const token = localStorage.getItem("authToken");
+    const publicPages = ["login.html", "signup.html", "homepage.html"];
+
+    const currentPage = window.location.pathname.split("/").pop();
+
+    // Agar login nahi hai aur page public nahi hai → redirect to login
+    if (!token && !publicPages.includes(currentPage)) {
+      alert("⚠️ Please log in to access this page.");
+      window.location.href = "login.html";
+    }
+  });
+</script>
+
+</head>
+<body class="bg-background font-sans text-text-primary">
+
+  <!-- ✅ Navbar (same as other pages) -->
+  <div id="navbar-container"></div>
+<script>
+  fetch("navbar.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    })
+    .catch(error => console.error("Navbar load failed:", error));
+</script>
+
+
+  <!-- ✅ Background Section -->
+  <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 py-12 flex items-center justify-center min-h-[calc(100vh-64px)]">
+    <div class="absolute inset-0 opacity-10">
+      <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <rect width="100" height="100" fill="url(#grid)" class="text-primary"/>
+      </svg>
+    </div>
+
+    <!-- ✅ White Card -->
+    <div class="bg-white rounded-2xl shadow-lg p-8 w-full max-w-3xl relative">
+      <h1 class="text-3xl font-bold text-center mb-2 text-text-primary">🩺 Smart Health Assessment</h1>
+      <p class="text-center text-text-secondary mb-6">Answer a few quick questions to help us analyze your symptoms and suggest possible conditions.</p>
+
+      <form id="healthForm" class="space-y-5">
+        <h3 class="text-xl font-semibold text-text-primary bg-primary-50 px-4 py-2 rounded-lg">Basic Information</h3>
+      <!-- <label class="block text-sm font-medium text-text-primary">Name</label>
+      <textarea id="symptomsTextarea" rows="1" placeholder="Name" class="input-field w-full pr-12 resize-y"></textarea> -->
+        <label class="block text-sm font-medium text-text-primary">Age</label>
+        <select class="input-field w-full" required>
+          <option value="" disabled selected>Select</option>
+          <option>Below 18</option>
+          <option>18–30</option>
+          <option>31–45</option>
+          <option>46–60</option>
+          <option>Above 60</option>
+        </select>
+
+        <label class="block text-sm font-medium text-text-primary">Gender</label>
+        <select class="input-field w-full" required>
+          <option value="" disabled selected>Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+
+        <label class="block text-sm font-medium text-text-primary">Existing Conditions</label>
+        <select class="input-field w-full" required>
+          <option value="" disabled selected>Select</option>
+          <option>None</option>
+          <option>Diabetes</option>
+          <option>Hypertension (High BP)</option>
+          <option>Asthma</option>
+          <option>Thyroid</option>
+          <option>Heart Disease</option>
+          <option>Others</option>
+        </select>
+
+        <label class="block text-sm font-medium text-text-primary">Do you smoke or drink alcohol?</label>
+        <select class="input-field w-full" required>
+          <option value="" disabled selected>Select</option>
+          <option>No</option>
+          <option>Occasionally</option>
+          <option>Regularly</option>
+        </select>
+
+        <h3 class="text-xl font-semibold text-text-primary bg-primary-50 px-4 py-2 rounded-lg">Main Symptoms</h3>
+        <p class="text-sm text-text-secondary">Please describe your current symptoms:</p>
+        <div class="relative">
+          <textarea id="symptomsTextarea" rows="4" placeholder="Type or speak your symptoms..." class="input-field w-full pr-12 resize-y"></textarea>
+          <span id="voiceInputToggle" class="material-icons absolute right-3 bottom-3 cursor-pointer text-primary hover:text-secondary transition">mic</span>
+        </div>
+
+        <h3 class="text-xl font-semibold text-text-primary bg-primary-50 px-4 py-2 rounded-lg"> Heart / Chest Section</h3>
+        <label class="block text-sm font-medium text-text-primary">Heart or Chest Issue:</label>
+        <select id="heartCondition" class="input-field w-full">
+          <option value="" disabled selected>Select</option>
+          <option>Normal (No chest-related problem)</option>
+          <option>Chest Pain / Tightness</option>
+          <option>Burning or Pressure</option>
+          <option>Pain spreading to arm, jaw, or back</option>
+          <option>Shortness of breath</option>
+          <option>Other</option>
+        </select>
+
+        <label class="block text-sm font-medium text-text-primary">Type of Pain:</label>
+        <select class="input-field w-full">
+          <option value="" disabled selected>Select</option>
+          <option>Pressure</option>
+          <option>Burning</option>
+          <option>Stabbing</option>
+          <option>Tightness</option>
+          <option>None</option>
+        </select>
+
+        <label class="block text-sm font-medium text-text-primary">Duration of Pain:</label>
+        <select class="input-field w-full">
+          <option value="" disabled selected>Select</option>
+          <option>Seconds</option>
+          <option>Minutes</option>
+          <option>Hours</option>
+          <option>Continuous</option>
+          <option>Not applicable</option>
+        </select>
+
+        <h3 class="text-xl font-semibold text-text-primary bg-primary-50 px-4 py-2 rounded-lg"> Optional Health Data</h3>
+        <label class="block text-sm font-medium text-text-primary">Heart Rate (BPM)</label>
+        <input type="number" class="input-field w-full" placeholder="Optional" />
+
+        <label class="block text-sm font-medium text-text-primary">Blood Pressure (mmHg)</label>
+        <input type="text" class="input-field w-full" placeholder="Optional" />
+
+        <label class="block text-sm font-medium text-text-primary">Oxygen Level (SpO₂)</label>
+        <input type="number" class="input-field w-full" placeholder="Optional" />
+
+        <h3 class="text-xl font-semibold text-text-primary bg-primary-50 px-4 py-2 rounded-lg">Additional Information</h3>
+        <label class="block text-sm font-medium text-text-primary">Body Temperature (°C)</label>
+        <input type="number" step="0.1" class="input-field w-full" placeholder="Optional" />
+
+        <label class="block text-sm font-medium text-text-primary">Any recent infection, surgery, or medication?</label>
+        <textarea class="input-field w-full" placeholder="Optional"></textarea>
+
+        <label class="block text-sm font-medium text-text-primary">Current Location (Optional)</label>
+        <input type="text" class="input-field w-full" placeholder="City or Area" />
+
+        <button type="submit" class="btn-primary w-full mt-6"> Analyze My Health</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-white border-t border-surface-200 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-text-secondary text-sm">
+      © 2025 Smart Health Assistant. All rights reserved.
+    </div>
+  </footer>
+  <script src="../js/healthAssessment.js"></script>
+
+<!-- mobile menu toggle (keeps same behavior as other pages) -->
+<script>
+  document.getElementById("mobile-menu-button").addEventListener("click", () => {
+    document.getElementById("mobile-menu").classList.toggle("hidden");
+  });
+</script>
+<script src="../js/authButton.js"></script>
+<script src="../js/sos.js"></script>
+
+</body>
+</html>

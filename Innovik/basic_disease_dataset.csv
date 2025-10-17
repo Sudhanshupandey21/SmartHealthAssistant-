@@ -1,0 +1,76 @@
+Disease,Symptom1,Symptom2,Symptom3,Symptom4,Symptom5,Symptom6,Symptom7,Symptom8,Symptom9,Symptom10,Probability (%),Previous Cases,Suggestion
+Common Cold,fever,headache,cough,body ache,sore throat,sneezing,runny nose,chills,congestion,fatigue,80.65,1926643,Medication and rest required
+Common Cold,headache,fever,fatigue,congestion,runny nose,body ache,chills,cough,sneezing,sore throat,76.34,5709937,Healthy diet and exercise recommended
+Common Cold,fever,chills,body ache,congestion,sneezing,cough,headache,runny nose,sore throat,fatigue,74.03,9296870,Seek emergency care if persists
+Common Cold,headache,fatigue,runny nose,chills,fever,congestion,sneezing,cough,body ache,sore throat,76.07,1329998,Consult doctor immediately
+Common Cold,cough,sneezing,body ache,headache,runny nose,chills,fever,sore throat,congestion,fatigue,70.65,4742933,"Rest, hydration, paracetamol"
+Flu,sore throat,vomiting,nausea,chills,cough,fever,headache,body ache,fatigue,weakness,92.84,9709597,Medication and rest required
+Flu,weakness,fatigue,headache,cough,vomiting,fever,chills,nausea,sore throat,body ache,98.11,1042932,Consult doctor immediately
+Flu,fever,fatigue,weakness,headache,cough,chills,vomiting,body ache,sore throat,nausea,83.09,6782935,Seek emergency care if persists
+Flu,nausea,chills,weakness,sore throat,vomiting,cough,fatigue,body ache,headache,fever,98.22,4379610,"Rest, hydration, paracetamol"
+Flu,cough,nausea,fever,sore throat,vomiting,fatigue,body ache,chills,headache,weakness,86.99,6356193,Healthy diet and exercise recommended
+Typhoid,headache,loss of appetite,abdominal pain,diarrhea,nausea,constipation,high fever,weakness,dry cough,fatigue,80.02,1956184,Seek emergency care if persists
+Typhoid,high fever,loss of appetite,dry cough,fatigue,constipation,headache,nausea,weakness,abdominal pain,diarrhea,88.75,1985974,Consult doctor immediately
+Typhoid,fatigue,high fever,weakness,nausea,headache,loss of appetite,diarrhea,abdominal pain,dry cough,constipation,98.89,7403903,Medication and rest required
+Typhoid,nausea,abdominal pain,constipation,loss of appetite,headache,weakness,diarrhea,fatigue,dry cough,high fever,97.45,1448122,Seek emergency care if persists
+Typhoid,constipation,abdominal pain,diarrhea,high fever,weakness,nausea,dry cough,fatigue,headache,loss of appetite,87.88,8059237,Seek emergency care if persists
+Dengue,fatigue,high fever,rash,nausea,loss of appetite,vomiting,headache,joint pain,muscle pain,weakness,78.74,5421894,Medication and rest required
+Dengue,weakness,joint pain,nausea,headache,loss of appetite,high fever,fatigue,rash,vomiting,muscle pain,95.78,600699,Healthy diet and exercise recommended
+Dengue,high fever,vomiting,loss of appetite,nausea,headache,weakness,fatigue,joint pain,rash,muscle pain,84,604951,"Rest, hydration, paracetamol"
+Dengue,muscle pain,headache,loss of appetite,joint pain,vomiting,high fever,rash,weakness,nausea,fatigue,86.57,3831177,Medication and rest required
+Dengue,weakness,high fever,loss of appetite,muscle pain,rash,nausea,headache,joint pain,vomiting,fatigue,81.81,3305261,Consult doctor immediately
+Malaria,high fever,fatigue,vomiting,chills,weakness,loss of appetite,sweating,nausea,body ache,headache,75.48,9076194,Consult doctor immediately
+Malaria,fatigue,body ache,headache,high fever,loss of appetite,sweating,nausea,vomiting,chills,weakness,75.67,1796801,Healthy diet and exercise recommended
+Malaria,chills,loss of appetite,fatigue,high fever,sweating,body ache,nausea,weakness,vomiting,headache,79.3,8333862,Seek emergency care if persists
+Malaria,chills,fatigue,nausea,headache,body ache,sweating,loss of appetite,high fever,vomiting,weakness,73.5,7991278,Medication and rest required
+Malaria,nausea,high fever,weakness,vomiting,loss of appetite,body ache,fatigue,sweating,headache,chills,87.1,6145614,"Rest, hydration, paracetamol"
+Anemia,brittle nails,pale skin,dizziness,fatigue,loss of appetite,shortness of breath,cold hands,headache,weakness,rapid heartbeat,88.05,8202833,Seek emergency care if persists
+Anemia,dizziness,rapid heartbeat,shortness of breath,brittle nails,cold hands,headache,weakness,loss of appetite,pale skin,fatigue,74.41,5993714,Consult doctor immediately
+Anemia,rapid heartbeat,headache,dizziness,weakness,shortness of breath,loss of appetite,pale skin,brittle nails,cold hands,fatigue,70.29,3184422,Consult doctor immediately
+Anemia,rapid heartbeat,headache,weakness,pale skin,shortness of breath,loss of appetite,dizziness,brittle nails,cold hands,fatigue,91.91,1027462,Seek emergency care if persists
+Anemia,brittle nails,pale skin,dizziness,fatigue,rapid heartbeat,loss of appetite,headache,weakness,cold hands,shortness of breath,92.5,7990642,Seek emergency care if persists
+Diabetes,dry mouth,itchy skin,blurred vision,fatigue,increased thirst,hunger,frequent urination,weight loss,numbness in feet,slow healing,86.47,3587959,Seek emergency care if persists
+Diabetes,dry mouth,hunger,weight loss,fatigue,numbness in feet,frequent urination,itchy skin,increased thirst,slow healing,blurred vision,94.48,2490671,Medication and rest required
+Diabetes,itchy skin,slow healing,increased thirst,blurred vision,weight loss,dry mouth,hunger,numbness in feet,fatigue,frequent urination,71.59,8834768,"Rest, hydration, paracetamol"
+Diabetes,dry mouth,weight loss,hunger,increased thirst,frequent urination,fatigue,itchy skin,blurred vision,numbness in feet,slow healing,91.31,6516028,Consult doctor immediately
+Diabetes,slow healing,itchy skin,numbness in feet,weight loss,frequent urination,blurred vision,fatigue,dry mouth,increased thirst,hunger,88.35,4218774,Healthy diet and exercise recommended
+Migraine,headache,confusion,fatigue,irritability,blurred vision,nausea,sound sensitivity,dizziness,vomiting,light sensitivity,93.73,1936048,"Rest, hydration, paracetamol"
+Migraine,light sensitivity,vomiting,blurred vision,nausea,sound sensitivity,dizziness,confusion,headache,irritability,fatigue,88.33,7719587,Seek emergency care if persists
+Migraine,dizziness,nausea,vomiting,confusion,irritability,light sensitivity,fatigue,sound sensitivity,blurred vision,headache,80.92,907195,Medication and rest required
+Migraine,vomiting,blurred vision,light sensitivity,headache,dizziness,irritability,sound sensitivity,nausea,fatigue,confusion,85.5,9335969,"Rest, hydration, paracetamol"
+Migraine,irritability,vomiting,light sensitivity,fatigue,confusion,headache,blurred vision,dizziness,nausea,sound sensitivity,82.41,2476801,Consult doctor immediately
+Asthma,trouble sleeping,tight chest,anxiety,chest tightness,wheezing,rapid breathing,fatigue,coughing,blue lips,shortness of breath,72.66,3260014,Medication and rest required
+Asthma,tight chest,rapid breathing,wheezing,chest tightness,blue lips,anxiety,fatigue,trouble sleeping,shortness of breath,coughing,88.73,4647150,Medication and rest required
+Asthma,wheezing,coughing,tight chest,chest tightness,shortness of breath,blue lips,fatigue,rapid breathing,trouble sleeping,anxiety,84.48,6517569,Healthy diet and exercise recommended
+Asthma,anxiety,tight chest,blue lips,trouble sleeping,wheezing,shortness of breath,coughing,chest tightness,fatigue,rapid breathing,94.55,6858237,Medication and rest required
+Asthma,coughing,tight chest,trouble sleeping,fatigue,anxiety,blue lips,rapid breathing,shortness of breath,wheezing,chest tightness,72.71,2031757,Healthy diet and exercise recommended
+Allergy,itchy eyes,congestion,sneezing,itchy skin,fatigue,runny nose,watery eyes,cough,swelling,rash,78.04,2444321,Seek emergency care if persists
+Allergy,sneezing,watery eyes,itchy skin,itchy eyes,cough,fatigue,runny nose,congestion,rash,swelling,73.51,8325185,"Rest, hydration, paracetamol"
+Allergy,itchy eyes,congestion,itchy skin,rash,cough,sneezing,runny nose,swelling,fatigue,watery eyes,81.73,3641044,Consult doctor immediately
+Allergy,watery eyes,runny nose,fatigue,congestion,itchy eyes,cough,sneezing,rash,swelling,itchy skin,78.99,5564619,Healthy diet and exercise recommended
+Allergy,itchy skin,cough,runny nose,swelling,congestion,fatigue,rash,itchy eyes,sneezing,watery eyes,90.36,8409541,Healthy diet and exercise recommended
+Food Poisoning,fever,abdominal pain,chills,diarrhea,nausea,vomiting,loss of appetite,fatigue,weakness,dehydration,74.88,3474098,"Rest, hydration, paracetamol"
+Food Poisoning,nausea,chills,fever,loss of appetite,dehydration,diarrhea,fatigue,vomiting,abdominal pain,weakness,93.71,3154363,Seek emergency care if persists
+Food Poisoning,loss of appetite,fatigue,vomiting,abdominal pain,nausea,fever,dehydration,diarrhea,chills,weakness,82.04,3558799,Medication and rest required
+Food Poisoning,chills,dehydration,abdominal pain,weakness,nausea,loss of appetite,fever,fatigue,vomiting,diarrhea,94.38,7142510,"Rest, hydration, paracetamol"
+Food Poisoning,fatigue,abdominal pain,fever,loss of appetite,chills,weakness,nausea,dehydration,diarrhea,vomiting,97.86,6820320,Healthy diet and exercise recommended
+Acidity,indigestion,fatigue,burping,bloating,sore throat,vomiting,nausea,loss of appetite,chest pain,heartburn,80.54,900800,Seek emergency care if persists
+Acidity,heartburn,fatigue,sore throat,vomiting,nausea,loss of appetite,chest pain,burping,indigestion,bloating,74.65,1762903,Consult doctor immediately
+Acidity,bloating,fatigue,heartburn,sore throat,vomiting,indigestion,loss of appetite,nausea,chest pain,burping,78.33,582107,Healthy diet and exercise recommended
+Acidity,burping,chest pain,fatigue,heartburn,sore throat,vomiting,indigestion,loss of appetite,nausea,bloating,97.79,543131,Healthy diet and exercise recommended
+Acidity,nausea,sore throat,vomiting,indigestion,heartburn,loss of appetite,fatigue,chest pain,burping,bloating,93.69,4308149,"Rest, hydration, paracetamol"
+Dehydration,weakness,dry mouth,dark urine,confusion,fatigue,dry skin,thirst,dizziness,rapid heartbeat,headache,91.16,2003394,Healthy diet and exercise recommended
+Dehydration,dry skin,thirst,weakness,rapid heartbeat,headache,fatigue,confusion,dark urine,dry mouth,dizziness,76.03,6842262,Consult doctor immediately
+Dehydration,confusion,weakness,fatigue,headache,thirst,dry mouth,dry skin,rapid heartbeat,dark urine,dizziness,73.76,4933706,Seek emergency care if persists
+Dehydration,confusion,fatigue,dry skin,rapid heartbeat,weakness,headache,thirst,dizziness,dry mouth,dark urine,73.96,3432360,Seek emergency care if persists
+Dehydration,dry mouth,thirst,weakness,headache,fatigue,dry skin,confusion,dark urine,rapid heartbeat,dizziness,96.6,9499201,Healthy diet and exercise recommended
+Tooth Infection,ear pain,sensitivity,fever,bad breath,jaw pain,red gums,fatigue,difficulty eating,swelling,tooth pain,76.2,4021778,"Rest, hydration, paracetamol"
+Tooth Infection,ear pain,sensitivity,swelling,bad breath,difficulty eating,red gums,jaw pain,fever,fatigue,tooth pain,96.31,1032122,Medication and rest required
+Tooth Infection,bad breath,red gums,sensitivity,swelling,difficulty eating,fever,ear pain,jaw pain,tooth pain,fatigue,75.31,8518611,Healthy diet and exercise recommended
+Tooth Infection,red gums,swelling,bad breath,difficulty eating,tooth pain,ear pain,fever,jaw pain,sensitivity,fatigue,81.28,7379541,"Rest, hydration, paracetamol"
+Tooth Infection,fatigue,tooth pain,red gums,ear pain,fever,difficulty eating,bad breath,swelling,sensitivity,jaw pain,71.98,4391412,"Rest, hydration, paracetamol"
+Sinusitis,ear pain,cough,headache,fatigue,nasal congestion,loss of smell,fever,runny nose,facial pain,sore throat,93.16,5131004,Medication and rest required
+Sinusitis,ear pain,fever,headache,runny nose,facial pain,loss of smell,cough,fatigue,nasal congestion,sore throat,90.68,9040806,Consult doctor immediately
+Sinusitis,fatigue,ear pain,loss of smell,facial pain,nasal congestion,cough,headache,fever,sore throat,runny nose,76.81,8484387,Healthy diet and exercise recommended
+Sinusitis,headache,fatigue,sore throat,loss of smell,fever,nasal congestion,cough,ear pain,facial pain,runny nose,91.3,8773427,Seek emergency care if persists
+Sinusitis,runny nose,nasal congestion,fever,facial pain,cough,fatigue,ear pain,sore throat,headache,loss of smell,70.2,195251,Healthy diet and exercise recommended

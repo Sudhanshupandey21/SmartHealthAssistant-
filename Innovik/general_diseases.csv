@@ -1,0 +1,16 @@
+Disease,Probability (%),Previous Cases,Suggestion,Symptom1,Symptom2,Symptom3,Symptom4,Symptom5,Symptom6,Symptom7,Symptom8,Symptom9,Symptom10
+Common Cold,76.97,8829,"Rest, drink fluids, take paracetamol if needed.",sneezing,runny nose,sore throat,headache,fatigue,mild fever,congestion,cough,body ache,chills
+Flu,88.94,4872,Rest and stay hydrated. Consult doctor if severe.,high fever,cough,body ache,fatigue,sore throat,runny nose,chills,weakness,nausea,loss of appetite
+Migraine,76.24,35923,Take prescribed medication and rest in a dark room.,headache,nausea,vomiting,sensitivity to light,dizziness,blurred vision,fatigue,neck pain,irritability,sleep disturbance
+Food Poisoning,77.19,27737,Drink ORS and consult doctor if dehydration occurs.,vomiting,nausea,diarrhea,stomach pain,fever,fatigue,headache,cramps,loss of appetite,weakness
+Malaria,85.03,4192,Take antimalarial drugs as prescribed.,fever,chills,sweating,headache,nausea,vomiting,body ache,fatigue,abdominal pain,dizziness
+Typhoid,77.6,32603,Take antibiotics and drink clean water.,fever,fatigue,abdominal pain,headache,loss of appetite,diarrhea,nausea,vomiting,body pain,chills
+Dengue,90.13,41118,Drink fluids and rest; consult doctor if bleeding starts.,fever,rash,joint pain,headache,nausea,vomiting,fatigue,body ache,bleeding gums,chills
+Acidity,70.71,1383,Avoid spicy food and eat smaller meals.,heartburn,chest pain,vomiting,bloating,stomach pain,burping,nausea,loss of appetite,sour taste,discomfort
+Allergy,83.15,18105,Avoid allergens and take antihistamines.,sneezing,itchy eyes,runny nose,rash,cough,swelling,wheezing,fatigue,itchy skin,congestion
+Asthma,98.48,42078,Use inhaler and avoid triggers.,shortness of breath,wheezing,cough,chest tightness,fatigue,trouble sleeping,rapid breathing,bluish lips,anxiety,difficulty talking
+Dehydration,73.42,16809,Drink plenty of fluids and ORS.,thirst,dry mouth,fatigue,dizziness,dark urine,confusion,weakness,headache,dry skin,cramps
+Anemia,91.13,35543,Increase iron intake and consult doctor.,fatigue,pale skin,shortness of breath,weakness,dizziness,headache,cold hands,irregular heartbeat,chest pain,fainting
+Diarrhea,85.47,13705,Stay hydrated; take ORS and rest.,frequent loose stools,dehydration,abdominal cramps,nausea,vomiting,fatigue,fever,loss of appetite,weakness,bloating
+Cough,95.71,1431,Drink warm fluids and take cough syrup.,dry cough,wet cough,chest pain,fatigue,fever,runny nose,throat pain,breathlessness,headache,weakness
+Sinus Infection,81.17,29320,Use steam inhalation and take antibiotics if prescribed.,facial pain,headache,nasal congestion,runny nose,fatigue,cough,sore throat,loss of smell,pressure under eyes,fever

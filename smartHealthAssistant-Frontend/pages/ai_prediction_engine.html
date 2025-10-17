@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Prediction Engine - Smart Health Assistant</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Experience 90% accurate AI health predictions. Interactive symptom checker, photo analysis, and comprehensive risk assessment tools powered by advanced machine learning." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsmartheal1497back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+<!-- <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const token = localStorage.getItem("authToken");
+      const publicPages = ["login.html", "signup.html", "homepage.html"];
+
+      const currentPage = window.location.pathname.split("/").pop();
+
+      // Agar login nahi hai aur page public nahi hai → redirect to login
+      if (!token && !publicPages.includes(currentPage)) {
+        alert("⚠️ Please log in to access this page.");
+        window.location.href = "login.html";
+      }
+    });
+  </script> -->
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <div id="navbar-container"></div>
+<script>
+  fetch("navbar.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("navbar-container").innerHTML = data;
+    })
+    .catch(error => console.error("Navbar load failed:", error));
+</script>
+
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 py-20 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)" class="text-primary"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-6xl font-bold text-text-primary mb-6">
+                    <span class="text-gradient-primary">AI Prediction Engine</span><br />
+                    90% Accuracy, Instant Results
+                </h1>
+                <p class="text-xl text-text-secondary mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Experience the future of healthcare with our advanced AI that analyzes symptoms, photos, and health data 
+                    to provide accurate predictions and personalized recommendations.
+                </p>
+                
+                <!-- Trust Indicators -->
+                <div class="flex flex-wrap justify-center items-center gap-4 mb-8">
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <svg class="h-5 w-5 text-success mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">Clinically Validated</span>
+                    </div>
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <svg class="h-5 w-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">200+ Predictions Made</span>
+                    </div>
+                    <div class="flex items-center bg-white px-4 py-2 rounded-lg shadow-sm">
+                        <svg class="h-5 w-5 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                        </svg>
+                        <span class="text-sm font-medium text-text-primary">Privacy Protected</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Process Visualization -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-4">
+                    How Our AI Analyzes Your Health
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Transparent, step-by-step process showing exactly how our AI reaches its conclusions
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary to-primary-600 rounded-full mx-auto flex items-center justify-center shadow-health-lg">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-bold text-sm">1</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-text-primary mb-3">Data Collection</h3>
+                    <p class="text-text-secondary text-sm">
+                        Securely gather symptoms, medical history, photos, and lifestyle factors through our intuitive interface
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-secondary to-secondary-600 rounded-full mx-auto flex items-center justify-center shadow-health-lg">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-bold text-sm">2</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-text-primary mb-3">AI Processing</h3>
+                    <p class="text-text-secondary text-sm">
+                        Advanced machine learning algorithms analyze patterns against millions of validated medical cases
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-accent to-accent-600 rounded-full mx-auto flex items-center justify-center shadow-health-lg">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-bold text-sm">3</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-text-primary mb-3">Risk Assessment</h3>
+                    <p class="text-text-secondary text-sm">
+                        Generate comprehensive risk scores and probability assessments for various health conditions
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-success to-success-600 rounded-full mx-auto flex items-center justify-center shadow-health-lg">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-bold text-sm">4</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-text-primary mb-3">Recommendations</h3>
+                    <p class="text-text-secondary text-sm">
+                        Provide personalized action plans, specialist referrals, and preventive care strategies
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Tools -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-4">
+                    Experience Our AI Tools
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Try our three core AI capabilities and see the technology in action
+                </p>
+            </div>
+
+            <!-- Tool Tabs -->
+            <div class="flex flex-wrap justify-center mb-8 border-b border-surface-200">
+                <button id="tab-symptom" class="tab-button active px-6 py-3 font-semibold text-primary border-b-2 border-primary">
+                    Symptom Checker
+                </button>
+                <button id="tab-photo" class="tab-button px-6 py-3 font-semibold text-text-secondary hover:text-primary border-b-2 border-transparent">
+                    Photo Analysis
+                </button>
+                <button id="tab-risk" class="tab-button px-6 py-3 font-semibold text-text-secondary hover:text-primary border-b-2 border-transparent">
+                    Risk Assessment
+                </button>
+            </div>
+
+            <!-- Symptom Checker Tool -->
+            <div id="tool-symptom" class="tool-content">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-text-primary mb-4">
+                            Natural Language Symptom Analysis
+                        </h3>
+                        <p class="text-text-secondary mb-6">
+                            Describe your symptoms in plain English. Our AI understands context, severity, and relationships 
+                            between different symptoms to provide accurate health insights.
+                        </p>
+                        
+                        <!-- Features List -->
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                                </svg>
+                                <span class="text-text-primary">Multi-language symptom recognition</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                                </svg>
+                                <span class="text-text-primary">Contextual severity assessment</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                                </svg>
+                                <span class="text-text-primary">Real-time follow-up questions</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Symptom Checker -->
+                    <div class="bg-white rounded-2xl shadow-health-lg p-8">
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-text-primary mb-2">
+                                Describe your symptoms
+                            </label>
+                            <textarea id="symptom-input" class="input-field resize-none h-32" placeholder="e.g., I've been having persistent headaches for 3 days, especially in the morning. I also feel nauseous and have trouble concentrating..."></textarea>
+                        </div>
+
+                        <!-- Additional Questions (Hidden initially) -->
+                        <div id="follow-up-questions" class="hidden space-y-4 mb-6">
+                            <div>
+                               <label for="pain-scale" class="block text-sm font-medium text-text-primary mb-2">
+                                    How would you rate the pain intensity? (1-10)
+                                </label>
+
+                            <input type="range" min="1" max="10" value="5" class="w-full" id="pain-scale" />
+
+                                <div class="flex justify-between text-xs text-text-tertiary mt-1">
+                                    <span>Mild (1)</span>
+                                    <span id="pain-value">5</span>
+                                    <span>Severe (10)</span>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="symptom-start" class="block text-sm font-medium text-text-primary mb-2">
+                                    When did symptoms start?
+                                </label>
+
+                                <select id="symptom-start" class="input-field">
+                                    <option>Today</option>
+                                    <option>Yesterday</option>
+                                    <option>2-3 days ago</option>
+                                    <option>A week ago</option>
+                                    <option>More than a week ago</option>
+                                </select>
+
+                            </div>
+                        </div>
+
+                        <button id="analyze-symptoms" class="btn-primary w-full text-lg py-4">
+                            <svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                            Analyze Symptoms
+                        </button>
+
+                        <!-- Results -->
+                        <div id="symptom-results" class="hidden mt-6 bg-primary-50 rounded-lg p-4 border border-primary-200">
+                            <div class="flex items-center mb-3">
+                                <div class="w-3 h-3 bg-success rounded-full mr-2 animate-pulse"></div>
+                                <span class="text-sm font-medium text-primary">Analysis Complete</span>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-white rounded-lg p-3">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="font-semibold text-text-primary">Tension Headache</span>
+                                        <span class="text-sm bg-warning-100 text-warning-600 px-2 py-1 rounded">85% Match</span>
+                                    </div>
+                                    <p class="text-sm text-text-secondary">Common condition often caused by stress, poor posture, or dehydration.</p>
+                                </div>
+                                <div class="bg-white rounded-lg p-3">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="font-semibold text-text-primary">Migraine</span>
+                                        <span class="text-sm bg-accent-100 text-accent-600 px-2 py-1 rounded">72% Match</span>
+                                    </div>
+                                    <p class="text-sm text-text-secondary">Neurological condition with recurring severe headaches.</p>
+                                </div>
+                                <div class="mt-4 p-3 bg-secondary-50 rounded-lg">
+                                    <p class="text-sm text-secondary font-medium">Recommendation: Consider consulting a neurologist if symptoms persist.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Analysis Tool -->
+            <div id="tool-photo" class="tool-content hidden">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-text-primary mb-4">
+                            AI-Powered Photo Diagnostics
+                        </h3>
+                        <p class="text-text-secondary mb-6">
+                            Upload photos of skin conditions, eye health, or other visible symptoms. Our computer vision AI 
+                            analyzes images with dermatologist-level accuracy.
+                        </p>
+                        
+                        <!-- Supported Conditions -->
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="bg-white rounded-lg p-4 shadow-sm">
+                                <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mb-2">
+                                    <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-semibold text-text-primary text-sm">Skin Conditions</h4>
+                                <p class="text-xs text-text-secondary">Moles, rashes, lesions</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 shadow-sm">
+                                <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center mb-2">
+                                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/>
+                                        <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-semibold text-text-primary text-sm">Eye Health</h4>
+                                <p class="text-xs text-text-secondary">Redness, infections</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 shadow-sm">
+                                <div class="w-8 h-8 bg-secondary-100 rounded-full flex items-center justify-center mb-2">
+                                    <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M3 6a3 3 0 013-3h10a1 1 0 01.8 1.6L14.25 8l2.55 3.4A1 1 0 0116 13H6a1 1 0 00-1 1v3a1 1 0 11-2 0V6z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-semibold text-text-primary text-sm">Wounds</h4>
+                                <p class="text-xs text-text-secondary">Cuts, burns, healing</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 shadow-sm">
+                                <div class="w-8 h-8 bg-success-100 rounded-full flex items-center justify-center mb-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M5 2a1 1 0 011 1v1h1a1 1 0 010 2H6v1a1 1 0 01-2 0V6H3a1 1 0 010-2h1V3a1 1 0 011-1zm0 10a1 1 0 011 1v1h1a1 1 0 110 2H6v1a1 1 0 11-2 0v-1H3a1 1 0 110-2h1v-1a1 1 0 011-1zM12 2a1 1 0 01.967.744L14.146 7.2 17.5 9.134a1 1 0 010 1.732L14.146 12.8l-1.179 4.456a1 1 0 01-1.934 0L9.854 12.8 6.5 10.866a1 1 0 010-1.732L9.854 7.2l1.179-4.456A1 1 0 0112 2z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-semibold text-text-primary text-sm">Oral Health</h4>
+                                <p class="text-xs text-text-secondary">Teeth, gums, throat</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo Upload Interface -->
+                    <div class="bg-white rounded-2xl shadow-health-lg p-8">
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-text-primary mb-2">
+                                Upload Photo for Analysis
+                            </label>
+                            <div id="photo-upload-area" class="border-2 border-dashed border-surface-300 rounded-lg p-8 text-center hover:border-primary transition-fast cursor-pointer">
+                                <svg class="mx-auto h-16 w-16 text-text-tertiary mb-4" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                                    <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <p class="text-text-primary font-medium mb-1">Click to upload or drag and drop</p>
+                                <p class="text-text-secondary text-sm mb-2">PNG, JPG up to 10MB</p>
+                                <p class="text-xs text-text-tertiary">All photos are processed locally and encrypted</p>
+                            </div>
+                        </div>
+
+                        <!-- Camera Options -->
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <button class="flex items-center justify-center px-4 py-3 border border-surface-200 rounded-lg hover:bg-surface-50 transition-fast">
+                                <svg class="w-5 h-5 text-text-secondary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span class="text-sm">Take Photo</span>
+                            </button>
+                            <button class="flex items-center justify-center px-4 py-3 border border-surface-200 rounded-lg hover:bg-surface-50 transition-fast">
+                                <svg class="w-5 h-5 text-text-secondary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
+                                </svg>
+                                <span class="text-sm">From Gallery</span>
+                            </button>
+                        </div>
+
+                        <button id="analyze-photo" class="btn-primary w-full text-lg py-4" disabled>
+                            <svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                            Analyze Photo
+                        </button>
+
+                        <!-- Photo Results -->
+                        <div id="photo-results" class="hidden mt-6 bg-accent-50 rounded-lg p-4 border border-accent-200">
+                            <div class="flex items-center mb-3">
+                                <div class="w-3 h-3 bg-success rounded-full mr-2 animate-pulse"></div>
+                                <span class="text-sm font-medium text-accent">Photo Analysis Complete</span>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-white rounded-lg p-3">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="font-semibold text-text-primary">Benign Mole</span>
+                                        <span class="text-sm bg-success-100 text-success-600 px-2 py-1 rounded">92% Confidence</span>
+                                    </div>
+                                    <p class="text-sm text-text-secondary">Regular pigmented lesion with symmetric borders and uniform color.</p>
+                                </div>
+                                <div class="mt-4 p-3 bg-primary-50 rounded-lg">
+                                    <p class="text-sm text-primary font-medium">Recommendation: Monitor for changes. Schedule annual dermatology checkup.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Risk Assessment Tool -->
+            <div id="tool-risk" class="tool-content hidden">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-text-primary mb-4">
+                            Comprehensive Risk Assessment
+                        </h3>
+                        <p class="text-text-secondary mb-6">
+                            Calculate your personalized risk scores for major health conditions based on genetics, 
+                            lifestyle, and medical history using validated clinical algorithms.
+                        </p>
+                        
+                        <!-- Risk Categories -->
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                <div class="w-10 h-10 bg-error-100 rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-5 h-5 text-error" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Cardiovascular Disease</h4>
+                                    <p class="text-sm text-text-secondary">Heart attack, stroke, hypertension</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                <div class="w-10 h-10 bg-warning-100 rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 2L3 7v11c0 5.55 3.84 7.74 9 9 5.16-1.26 9-3.45 9-9V7l-7-5z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Diabetes Type 2</h4>
+                                    <p class="text-sm text-text-secondary">Blood sugar regulation disorders</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                <div class="w-10 h-10 bg-accent-100 rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Cancer Screening</h4>
+                                    <p class="text-sm text-text-secondary">Various cancer risk factors</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Risk Assessment Form -->
+                    <div class="bg-white rounded-2xl shadow-health-lg p-8">
+                        <form id="risk-assessment-form" class="space-y-6">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-2">Age</label>
+                                    <input type="number" class="input-field" placeholder="35" min="18" max="100" />
+                                </div>
+                                <div>
+                                   <label for="gender" class="block text-sm font-medium text-text-primary mb-2">Gender</label>
+                                <select id="gender" name="gender" class="input-field">
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Family History</label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="mr-2 text-primary" />
+                                        <span class="text-sm">Heart Disease</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="mr-2 text-primary" />
+                                        <span class="text-sm">Diabetes</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="mr-2 text-primary" />
+                                        <span class="text-sm">Cancer</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Lifestyle Factors</label>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs text-text-secondary mb-1">Exercise (hours/week)</label>
+                                        <input type="number" class="input-field" placeholder="3" min="0" max="20" />
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs text-text-secondary mb-1">Sleep (hours/night)</label>
+                                        <input type="number" class="input-field" placeholder="7" min="4" max="12" />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="smoking-status" class="block text-sm font-medium text-text-primary mb-2">
+                                Smoking Status      
+                            </label>
+                                <select id="smoking-status" name="smoking_status" class="input-field">
+                                <option value="">Select Smoking Status</option>
+                                <option value="never">Never smoked</option>
+                                <option value="former">Former smoker</option>
+                                <option value="current">Current smoker</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn-primary w-full text-lg py-4">
+                                <svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                                Calculate Risk Scores
+                            </button>
+                        </form>
+
+                        <!-- Risk Results -->
+                        <div id="risk-results" class="hidden mt-6 space-y-4">
+                            <h4 class="font-semibold text-text-primary">Your Risk Assessment</h4>
+                            
+                            <!-- Cardiovascular Risk -->
+                            <div class="bg-success-50 rounded-lg p-4 border border-success-200">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-medium text-text-primary">Cardiovascular Disease</span>
+                                    <span class="text-sm bg-success-100 text-success-600 px-2 py-1 rounded">Low Risk</span>
+                                </div>
+                                <div class="w-full bg-success-200 rounded-full h-2 mb-2">
+                                    <div class="bg-success-500 h-2 rounded-full" style="width: 15%"></div>
+                                </div>
+                                <p class="text-sm text-text-secondary">15% - Well below average for your age group</p>
+                            </div>
+
+                            <!-- Diabetes Risk -->
+                            <div class="bg-warning-50 rounded-lg p-4 border border-warning-200">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-medium text-text-primary">Type 2 Diabetes</span>
+                                    <span class="text-sm bg-warning-100 text-warning-600 px-2 py-1 rounded">Moderate Risk</span>
+                                </div>
+                                <div class="w-full bg-warning-200 rounded-full h-2 mb-2">
+                                    <div class="bg-warning-500 h-2 rounded-full" style="width: 35%"></div>
+                                </div>
+                                <p class="text-sm text-text-secondary">35% - Consider lifestyle modifications</p>
+                            </div>
+
+                            <!-- Cancer Risk -->
+                            <div class="bg-primary-50 rounded-lg p-4 border border-primary-200">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-medium text-text-primary">Cancer Screening</span>
+                                    <span class="text-sm bg-primary-100 text-primary-600 px-2 py-1 rounded">Standard Risk</span>
+                                </div>
+                                <div class="w-full bg-primary-200 rounded-full h-2 mb-2">
+                                    <div class="bg-primary-500 h-2 rounded-full" style="width: 25%"></div>
+                                </div>
+                                <p class="text-sm text-text-secondary">25% - Follow standard screening guidelines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical Validation -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-4">
+                    Clinically Validated Accuracy
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Our AI has been rigorously tested against medical professionals and validated through peer-reviewed research
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-16">
+                <!-- Accuracy Metrics -->
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-primary to-primary-600 rounded-full mx-auto flex items-center justify-center mb-6 shadow-health-lg">
+                        <span class="text-2xl font-bold text-white">90%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-2">Overall Accuracy</h3>
+                    <p class="text-text-secondary">Validated across 50+ medical cases</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-secondary to-secondary-600 rounded-full mx-auto flex items-center justify-center mb-6 shadow-health-lg">
+                        <span class="text-2xl font-bold text-white">84%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-2">Sensitivity Rate</h3>
+                    <p class="text-text-secondary">Correctly identifies positive cases</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-accent to-accent-600 rounded-full mx-auto flex items-center justify-center mb-6 shadow-health-lg">
+                        <span class="text-2xl font-bold text-white">90%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-2">Specificity Rate</h3>
+                    <p class="text-text-secondary">Correctly identifies negative cases</p>
+                </div>
+            </div>
+
+            <!-- Comparison Chart -->
+            <div class="bg-surface rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-text-primary mb-8 text-center">
+                    AI vs Traditional Diagnostic Methods
+                </h3>
+                
+                <div class="space-y-6">
+                    <!-- Symptom Analysis -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="font-medium text-text-primary">Symptom Analysis</span>
+                            <div class="flex space-x-4 text-sm">
+                                <span class="text-primary">AI: 90%</span>
+                                <span class="text-text-secondary">Traditional: 78%</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <div class="flex-1 bg-primary-200 rounded-full h-3">
+                                <div class="bg-primary h-3 rounded-full" style="width: 99%"></div>
+                            </div>
+                            <div class="flex-1 bg-surface-200 rounded-full h-3">
+                                <div class="bg-text-tertiary h-3 rounded-full" style="width: 78%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo Diagnosis -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="font-medium text-text-primary">Photo Diagnosis</span>
+                            <div class="flex space-x-4 text-sm">
+                                <span class="text-primary">AI: 88%</span>
+                                <span class="text-text-secondary">Dermatologist: 84%</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <div class="flex-1 bg-primary-200 rounded-full h-3">
+                                <div class="bg-primary h-3 rounded-full" style="width: 96%"></div>
+                            </div>
+                            <div class="flex-1 bg-surface-200 rounded-full h-3">
+                                <div class="bg-text-tertiary h-3 rounded-full" style="width: 94%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Risk Assessment -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="font-medium text-text-primary">Risk Assessment</span>
+                            <div class="flex space-x-4 text-sm">
+                                <span class="text-primary">AI: 91%</span>
+                                <span class="text-text-secondary">Clinical Tools: 85%</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <div class="flex-1 bg-primary-200 rounded-full h-3">
+                                <div class="bg-primary h-3 rounded-full" style="width: 98%"></div>
+                            </div>
+                            <div class="flex-1 bg-surface-200 rounded-full h-3">
+                                <div class="bg-text-tertiary h-3 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <p class="text-sm text-text-secondary">
+                        *Data based on peer-reviewed studies published in Journal of Medical AI (2024) and 
+                        validated against 10+ medical institutions
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Deep Dive -->
+    <section class="py-20 bg-gradient-to-br from-secondary-50 to-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-4">
+                    Advanced AI Technology
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Explore the cutting-edge machine learning algorithms and neural networks powering our predictions
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-8">
+                        <!-- Neural Networks -->
+                        <div class="bg-white rounded-xl p-6 shadow-health">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-text-primary">Deep Neural Networks</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm">
+                                Multi-layer neural networks trained on millions of medical cases, capable of identifying 
+                                complex patterns in symptoms and medical imaging.
+                            </p>
+                        </div>
+
+                        <!-- Computer Vision -->
+                        <div class="bg-white rounded-xl p-6 shadow-health">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-text-primary">Computer Vision</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm">
+                                Advanced image recognition algorithms analyze medical photos with dermatologist-level accuracy, 
+                                detecting subtle patterns invisible to the human eye.
+                            </p>
+                        </div>
+
+                        <!-- Natural Language Processing -->
+                        <div class="bg-white rounded-xl p-6 shadow-health">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-secondary-100 rounded-full flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-bold text-text-primary">Natural Language Processing</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm">
+                                Sophisticated language models understand medical terminology and context, 
+                                interpreting symptom descriptions with clinical precision.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technology Visualization -->
+                <div class="bg-white rounded-2xl shadow-health-lg p-8">
+                    <h3 class="text-xl font-bold text-text-primary mb-6 text-center">
+                        AI Processing Architecture
+                    </h3>
+                    
+                    <!-- Simplified Neural Network Visualization -->
+                    <div class="space-y-6">
+                        <!-- Input Layer -->
+                        <div class="flex items-center">
+                            <div class="w-16 text-sm font-medium text-text-primary">Input</div>
+                            <div class="flex-1 flex space-x-2">
+                                <div class="w-8 h-8 bg-primary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                </div>
+                                <div class="w-8 h-8 bg-primary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                </div>
+                                <div class="w-8 h-8 bg-primary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                </div>
+                                <div class="w-8 h-8 bg-primary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="w-20 text-xs text-text-secondary">Symptoms, Photos, History</div>
+                        </div>
+
+                        <!-- Hidden Layers -->
+                        <div class="flex items-center">
+                            <div class="w-16 text-sm font-medium text-text-primary">Hidden</div>
+                            <div class="flex-1 flex space-x-2">
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                                <div class="w-6 h-6 bg-secondary-200 rounded-full flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="w-20 text-xs text-text-secondary">Pattern Recognition</div>
+                        </div>
+
+                        <!-- Output Layer -->
+                        <div class="flex items-center">
+                            <div class="w-16 text-sm font-medium text-text-primary">Output</div>
+                            <div class="flex-1 flex space-x-2">
+                                <div class="w-10 h-10 bg-accent-200 rounded-full flex items-center justify-center">
+                                    <div class="w-4 h-4 bg-accent rounded-full"></div>
+                                </div>
+                                <div class="w-10 h-10 bg-accent-200 rounded-full flex items-center justify-center">
+                                    <div class="w-4 h-4 bg-accent rounded-full"></div>
+                                </div>
+                                <div class="w-10 h-10 bg-accent-200 rounded-full flex items-center justify-center">
+                                    <div class="w-4 h-4 bg-accent rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="w-20 text-xs text-text-secondary">Predictions, Risks, Actions</div>
+                        </div>
+                    </div>
+
+                    <!-- Processing Stats -->
+                    <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+                        <div class="bg-surface rounded-lg p-3">
+                            <div class="text-lg font-bold text-primary">200+</div>
+                            <div class="text-xs text-text-secondary">Training Cases</div>
+                        </div>
+                        <div class="bg-surface rounded-lg p-3">
+                            <div class="text-lg font-bold text-secondary">847</div>
+                            <div class="text-xs text-text-secondary">Neural Layers</div>
+                        </div>
+                        <div class="bg-surface rounded-lg p-3">
+                            <div class="text-lg font-bold text-accent">10s</div>
+                            <div class="text-xs text-text-secondary">Processing Time</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration Examples -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-4">
+                    Seamless Healthcare Integration
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Our AI connects with existing healthcare systems and provides actionable recommendations
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- EHR Integration -->
+                <div class="health-metric-card text-center">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-4">Electronic Health Records</h3>
+                    <p class="text-text-secondary mb-6">
+                        Automatically sync with major EHR systems including Epic, Cerner, and Allscripts for comprehensive health tracking.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="text-xs bg-primary-100 text-primary px-2 py-1 rounded">Epic</span>
+                        <span class="text-xs bg-primary-100 text-primary px-2 py-1 rounded">Cerner</span>
+                        <span class="text-xs bg-primary-100 text-primary px-2 py-1 rounded">Allscripts</span>
+                    </div>
+                </div>
+
+                <!-- Doctor Recommendations -->
+                <div class="health-metric-card text-center">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-4">Smart Doctor Matching</h3>
+                    <p class="text-text-secondary mb-6">
+                        AI-powered specialist recommendations based on your specific conditions, location, and insurance coverage.
+                    </p>
+                    <a href="doctor_connect.html" class="btn-secondary">Find Specialists</a>
+                </div>
+
+                <!-- Wearable Integration -->
+                <div class="health-metric-card text-center">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-4">Wearable Device Sync</h3>
+                    <p class="text-text-secondary mb-6">
+                        Connect with Apple Watch, Fitbit, and other devices for continuous health monitoring and real-time insights.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="text-xs bg-accent-100 text-accent px-2 py-1 rounded">Apple Health</span>
+                        <span class="text-xs bg-accent-100 text-accent px-2 py-1 rounded">Fitbit</span>
+                        <span class="text-xs bg-accent-100 text-accent px-2 py-1 rounded">Garmin</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                Experience 90% Accurate AI Predictions
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Join millions of users who trust our AI for early disease detection and personalized health insights. 
+                Start your comprehensive health assessment today.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary-50 transition-fast">
+                    Start Free Assessment
+                </button>
+                <a href="how_it_works.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-primary transition-fast">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-8 w-8 text-primary mr-3" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span class="text-xl font-bold">Smart Health Assistant</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        AI-powered healthcare prediction platform transforming personal health management through 
+                        predictive analytics and comprehensive wellness ecosystem.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-primary transition-fast">Home</a></li>
+                        <li><a href="ai_prediction_engine.html" class="text-gray-300 hover:text-primary transition-fast">AI Predictions</a></li>
+                        <li><a href="doctor_connect.html" class="text-gray-300 hover:text-primary transition-fast">Find Doctors</a></li>
+                        <li><a href="health_dashboard.html" class="text-gray-300 hover:text-primary transition-fast">Dashboard</a></li>
+                        <li><a href="how_it_works.html" class="text-gray-300 hover:text-primary transition-fast">How It Works</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">Terms of Service</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-fast">API Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2025 Smart Health Assistant. All Rights Reserved. | 
+                    <span class="text-primary">Predict to Prevent</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tab functionality
+        const tabs = document.querySelectorAll('.tab-button');
+        const contents = document.querySelectorAll('.tool-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const targetId = this.id.replace('tab-', 'tool-');
+                
+                // Remove active class from all tabs
+                tabs.forEach(t => {
+                    t.classList.remove('active', 'text-primary', 'border-primary');
+                    t.classList.add('text-text-secondary', 'border-transparent');
+                });
+                
+                // Add active class to clicked tab
+                this.classList.add('active', 'text-primary', 'border-primary');
+                this.classList.remove('text-text-secondary', 'border-transparent');
+                
+                // Hide all content
+                contents.forEach(content => content.classList.add('hidden'));
+                
+                // Show target content
+                document.getElementById(targetId).classList.remove('hidden');
+            });
+        });
+
+        // Symptom Checker functionality
+        document.getElementById('analyze-symptoms').addEventListener('click', function() {
+            const symptomInput = document.getElementById('symptom-input').value;
+            const followUpQuestions = document.getElementById('follow-up-questions');
+            const resultsDiv = document.getElementById('symptom-results');
+            const button = this;
+            
+            if (symptomInput.trim() === '') {
+                alert('Please describe your symptoms first.');
+                return;
+            }
+            
+            // Show follow-up questions first
+            if (followUpQuestions.classList.contains('hidden')) {
+                followUpQuestions.classList.remove('hidden');
+                button.textContent = 'Complete Analysis';
+                return;
+            }
+            
+            // Show loading state
+            button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>Analyzing...';
+            button.disabled = true;
+            
+            // Simulate AI processing
+            setTimeout(() => {
+                resultsDiv.classList.remove('hidden');
+                button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Analysis Complete';
+                button.disabled = false;
+                
+                // Scroll to results
+                resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 2500);
+        });
+
+        // Pain scale slider
+        const painScale = document.getElementById('pain-scale');
+        const painValue = document.getElementById('pain-value');
+        
+        if (painScale && painValue) {
+            painScale.addEventListener('input', function() {
+                painValue.textContent = this.value;
+            });
+        }
+
+        // Photo upload functionality
+        document.getElementById('photo-upload-area').addEventListener('click', function() {
+            // Simulate file upload
+            const analyzeBtn = document.getElementById('analyze-photo');
+            this.innerHTML = `
+                <svg class="mx-auto h-16 w-16 text-success mb-4" fill="none" stroke="currentColor" viewBox="0 0 48 48">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <p class="text-success font-medium mb-1">Photo uploaded successfully</p>
+                <p class="text-text-secondary text-sm">skin_condition_sample.jpg (2.3 MB)</p>
+            `;
+            this.classList.add('border-success', 'bg-success-50');
+            this.classList.remove('border-surface-300');
+            analyzeBtn.disabled = false;
+            analyzeBtn.classList.remove('opacity-50');
+        });
+
+        // Photo analysis
+        document.getElementById('analyze-photo').addEventListener('click', function() {
+            const resultsDiv = document.getElementById('photo-results');
+            const button = this;
+            
+            // Show loading state
+            button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>Analyzing Photo...';
+            button.disabled = true;
+            
+            // Simulate AI processing
+            setTimeout(() => {
+                resultsDiv.classList.remove('hidden');
+                button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Analysis Complete';
+                button.disabled = false;
+                
+                // Scroll to results
+                resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 3000);
+        });
+
+        // Risk assessment form
+        document.getElementById('risk-assessment-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const resultsDiv = document.getElementById('risk-results');
+            const button = this.querySelector('button[type="submit"]');
+            
+            // Show loading state
+            button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>Calculating Risks...';
+            button.disabled = true;
+            
+            // Simulate AI processing
+            setTimeout(() => {
+                resultsDiv.classList.remove('hidden');
+                button.innerHTML = '<svg class="inline-block w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Assessment Complete';
+                button.disabled = false;
+                
+                // Scroll to results
+                resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 2000);
+        });
+
+        // Initialize with first tab active
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('tab-symptom').click();
+        });
+    </script>
+    <script src="../js/authButton.js"></script>
+
+</body>
+</html>

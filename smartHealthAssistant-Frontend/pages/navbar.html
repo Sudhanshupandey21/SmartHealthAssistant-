@@ -1,0 +1,42 @@
+<!-- navbar.html -->
+<nav class="bg-white shadow-health sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <div class="flex items-center">
+        <svg class="h-8 w-8 text-primary mr-3" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+        </svg>
+        <span class="text-xl font-bold text-text-primary">Smart Health Assistant</span>
+      </div>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="homepage.html" class="text-text-secondary hover:text-primary transition-fast">Home</a>
+        <a href="ai_prediction_engine.html" class="text-text-secondary hover:text-primary transition-fast">AI Predictions</a>
+        <a href="doctor_connect.html" class="text-text-secondary hover:text-primary transition-fast">Find Doctors</a>
+        <a href="health_dashboard.html" class="text-text-secondary hover:text-primary transition-fast">Dashboard</a>
+        <a href="how_it_works.html" class="text-text-secondary hover:text-primary transition-fast">How It Works</a>
+        <a href="success_stories.html" class="text-text-secondary hover:text-primary transition-fast">Success Stories</a>
+        <a id="auth-button" href="login.html" class="btn-primary">Get Started</a>
+      </div>
+
+      <div class="md:hidden">
+        <button id="mobile-menu-button" class="text-text-secondary hover:text-primary" aria-label="Open mobile menu">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-surface-200">
+    <div class="px-2 pt-2 pb-3 space-y-1">
+      <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Home</a>
+      <a href="ai_prediction_engine.html" class="block px-3 py-2 text-text-secondary hover:text-primary">AI Predictions</a>
+      <a href="doctor_connect.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Find Doctors</a>
+      <a href="health_dashboard.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Dashboard</a>
+      <a href="how_it_works.html" class="block px-3 py-2 text-text-secondary hover:text-primary">How It Works</a>
+      <a href="success_stories.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Success Stories</a>
+    </div>
+  </div>
+</nav>
