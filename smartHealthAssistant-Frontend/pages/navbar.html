@@ -13,10 +13,11 @@
         <a href="homepage.html" class="text-text-secondary hover:text-primary transition-fast">Home</a>
         <a href="ai_prediction_engine.html" class="text-text-secondary hover:text-primary transition-fast">AI Predictions</a>
         <a href="doctor_connect.html" class="text-text-secondary hover:text-primary transition-fast">Find Doctors</a>
-        <a href="health_dashboard.html" class="text-text-secondary hover:text-primary transition-fast">Dashboard</a>
         <a href="how_it_works.html" class="text-text-secondary hover:text-primary transition-fast">How It Works</a>
         <a href="success_stories.html" class="text-text-secondary hover:text-primary transition-fast">Success Stories</a>
-        <a id="auth-button" href="login.html" class="btn-primary">Get Started</a>
+        <!-- Desktop dashboard link (hidden by default; shown when logged in) -->
+        <a id="nav-dashboard-desktop" href="health_dashboard.html" class="hidden text-text-secondary hover:text-primary transition-fast">Dashboard</a>
+      <a id="auth-button" href="login.html" data-default-next="health_dashboard.html" class="btn-primary">Get Started</a>
       </div>
 
       <div class="md:hidden">
@@ -34,9 +35,12 @@
       <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Home</a>
       <a href="ai_prediction_engine.html" class="block px-3 py-2 text-text-secondary hover:text-primary">AI Predictions</a>
       <a href="doctor_connect.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Find Doctors</a>
-      <a href="health_dashboard.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Dashboard</a>
       <a href="how_it_works.html" class="block px-3 py-2 text-text-secondary hover:text-primary">How It Works</a>
-      <a href="success_stories.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Success Stories</a>
+      <a id="mobile-success-stories" href="success_stories.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Success Stories</a>
+      <!-- Mobile dashboard link (hidden until login) -->
+      <a id="nav-dashboard-mobile" href="health_dashboard.html" class="hidden block px-3 py-2 text-text-secondary hover:text-primary">Dashboard</a>
+      <!-- Mobile auth button (will be updated by navbar.js) -->
+      <a id="mobile-auth-button" href="login.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Get Started</a>
     </div>
   </div>
 </nav>
